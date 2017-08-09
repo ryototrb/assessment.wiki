@@ -1,6 +1,7 @@
 # あなたのいいところ診断について
 ### 使い方あなたの名前を入力して、診断するボタンをおしてください。
 
+
 ###ページはこちらから
 [リンク](https://ryototrb.github.io/assessment/assessment.html)
 
