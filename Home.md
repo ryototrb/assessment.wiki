@@ -3,7 +3,7 @@
 
 
 ### ページはこちらから
-[リンク](https://ryototrb.github.io/assessment/assessment.html)
+[こちらから](https://ryototrb.github.io/assessment/assessment.html)
 
 ### 制約事項
 Chrome でしか動作しません。
