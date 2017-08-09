@@ -2,7 +2,7 @@
 ### 使い方あなたの名前を入力して、診断するボタンをおしてください。
 
 ###ページはこちらから
-[こちらから](https://ryototrb.github.io/assessment/assessment.html)
+[リンク](https://ryototrb.github.io/assessment/assessment.html)
 
 ### 制約事項
 Chrome でしか動作しません。
